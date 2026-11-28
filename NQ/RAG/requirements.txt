@@ -1,0 +1,10 @@
+llama-cpp-python>=0.3
+langchain-chroma>=0.2
+langchain-core>=0.3
+chromadb>=0.5
+pandas>=2
+pyarrow>=14
+numpy>=1.24
+matplotlib>=3.9
+requests>=2
+beautifulsoup4>=4.12

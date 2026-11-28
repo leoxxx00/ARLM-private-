@@ -1,0 +1,4 @@
+pyarrow>=14
+pandas>=2
+numpy>=1.24
+matplotlib>=3.9
